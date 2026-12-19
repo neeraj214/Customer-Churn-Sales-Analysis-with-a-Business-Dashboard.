@@ -5,6 +5,7 @@ xgboost
 imbalanced-learn
 shap
 plotly
+kaleido
 streamlit
 matplotlib
 seaborn
