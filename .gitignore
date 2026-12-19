@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Processed data & model artifacts
+data/processed/
+*.pkl
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
