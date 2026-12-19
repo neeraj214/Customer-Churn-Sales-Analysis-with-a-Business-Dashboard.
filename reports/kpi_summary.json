@@ -1,0 +1,46 @@
+{
+  "total_customers": 7043,
+  "churned_customers": 1869,
+  "retained_customers": 5174,
+  "churn_rate_pct": 26.54,
+  "monthly_revenue_lost": 139130.85,
+  "annual_revenue_lost": 1669570.2,
+  "arpu": 64.76,
+  "avg_tenure_months": 32.37,
+  "clv": 2096.41,
+  "customers_at_risk": 970,
+  "retention_by_tenure_group": [
+    {
+      "tenure_group": "0-12",
+      "total_customers": 2186,
+      "retained_customers": 1149,
+      "churned_customers": 1037,
+      "retention_rate_pct": 52.56,
+      "churn_rate_pct": 47.44
+    },
+    {
+      "tenure_group": "13-24",
+      "total_customers": 1024,
+      "retained_customers": 730,
+      "churned_customers": 294,
+      "retention_rate_pct": 71.29,
+      "churn_rate_pct": 28.71
+    },
+    {
+      "tenure_group": "25-48",
+      "total_customers": 1594,
+      "retained_customers": 1269,
+      "churned_customers": 325,
+      "retention_rate_pct": 79.61,
+      "churn_rate_pct": 20.39
+    },
+    {
+      "tenure_group": "49-72",
+      "total_customers": 2239,
+      "retained_customers": 2026,
+      "churned_customers": 213,
+      "retention_rate_pct": 90.49,
+      "churn_rate_pct": 9.51
+    }
+  ]
+}
